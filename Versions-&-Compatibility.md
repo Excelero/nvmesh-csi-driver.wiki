@@ -1,9 +1,10 @@
-## Version Info
-Driver Version:     0.0.1
+## Version Compatibility
+| NVMesh CSI Driver Version   |   CSI Spec    |  Kubernetes Support |  Notes   |
+|:---------------------------:|:-------------:|:-------------------:|:--------:|
+|       0.0.1                 |   1.1.0       |  1.15.4             |   alpha  |
+ 
 
-CSI spec version:   1.1.0
-
-## Supported Kubernetes Versions
+## More on Kubernetes Versions
 * Minimum Kubernetes Version 1.13
 * Block Volume Feature requires Kubernetes 1.14 or higher
 
