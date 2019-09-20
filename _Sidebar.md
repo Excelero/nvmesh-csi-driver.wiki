@@ -1,4 +1,4 @@
-![NVMesh CSI Driver](https://avatars0.githubusercontent.com/u/31927657?s=200&v=4)
+![NVMesh CSI Driver](https://www.excelero.com/wp-content/uploads/2018/08/Excelero.png)
 
   * [Home](https://github.com/Excelero/nvmesh-csi-driver/wiki/Home)
   * [Kubernetes](https://github.com/Excelero/nvmesh-csi-driver/wiki/Kubernetes)
